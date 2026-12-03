@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: MIT
+name = "dotnet"
+description = "Reusable standards for designing and developing .NET applications"
+visibility = "public"
+rules = []
+
+[families]
+STANDARD = { defined = "standards.md", type = "standard" }
+
+[[recipes]]
+name = "how-to-in-dotnet"
+description = "When asking how to do something in dotnet"
+budget = 1200
+steps = [
+  { step = "find", words = "{question}", kind = "standard", limit = 6 },
+  { step = "linked", edges = ["decidedBy", "evidencedBy"], direction = "out" },
+  { step = "take", n = 4 },
+]
